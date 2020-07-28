@@ -63,7 +63,7 @@ Pastikan terminal Anda sudah mengarah pada folder project Angular yang sebelumny
 
 MD memberikan pilihan untuk tema yang akan digunakan. MD memberikan 4 pilihan tema yang dapat kita pilih. Selain pilihan tema, MD juga menyediakan pilihan untuk memasukkan library untuk animasi.
 ***
-### **Menerapkan Template dalam Aplikasi, Membuat Toolbar, dan Membuat Card Daftar Alamat**
+### **Menerapkan Template dalam Aplikasi, Membuat Toolbar, dan Membuat Card Daftar Peserta**
 Sekarang kita akan memasang beberapa komponen UI kedalam aplikasi dengan langkah berikut ini:
 
 Memasukkan modul komponen Material Desain kedalam modul **app.module.ts**,
@@ -83,15 +83,16 @@ Tambahkan CSS pada file app.component.css dengan kode berikut ini:
 
 Setelah selesai mengedit beberapa file tadi,tulislah perintah ng serve maka tanda proses ini berhasil adalah munculnya informasi Compiled successfully. Buka browser Anda dan arahkan ke alamat localhost:4200. Artinya sistem Angular membuat server portable yang dapat diakses pada alamat domain localhost dengan port 4200. Hasilnya akan seperti ini:
 
-![image](https://user-images.githubusercontent.com/62318730/88610333-90c6f180-d0b0-11ea-8d7d-202df9bd36ea.png)
+![image](https://user-images.githubusercontent.com/62318730/88643962-92160f80-d0ec-11ea-870e-73167d947b0e.png)
+
 
 ***
 
-### **Dialog Penambahan Alamat**
+### **Dialog Penambahan Peserta**
 
 Aplikasi ini menggunakan MatDialog untuk menambahkan data baru. Membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah berikut.
 
-** ng generate component tambah-peserta**
+**ng generate component tambah-peserta**
 
 Pastikan terminal sudah mengarah pada project Angular. Perintah diatas akan membuat beberapa file secara otomatis seperti tampak pada gambar berikut:
 
@@ -101,7 +102,7 @@ Pada saat komponen baru dibuat, **secara otomatis** sistem Angular juga menambah
 
 ![image](https://user-images.githubusercontent.com/62318730/88617959-13a47800-d0c2-11ea-844a-f4dbcff174df.png)
 
-Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-peserta/tambah-peserta.component.html buatlah kode HTML berikut:
+Membuat desain HTML untuk menambahkan Peserta baru. Pada file tambah-peserta/tambah-peserta.component.html buatlah kode HTML berikut:
 
 ![image](https://user-images.githubusercontent.com/62318730/88636168-c1278380-d0e2-11ea-90a8-6364840ff5ea.png)
 
@@ -122,9 +123,9 @@ Pada browser yang telah menjalankan Angular dengan alamat domain localhost denga
 
 ***
 
-### **Dialog Detail Alamat**
+### **Dialog Detail Peserta**
 
-Dialog detail alamat digunakan untuk menampilkan data alamat secara detail. Proses untuk membuat dialog detail alamat ini sama seperti saat membuat dialog tambah alamat. Perbedaannya hanyalah pada kode HTML pada dialog yang dibuat. Ikuti langkah berikut:
+Dialog detail peserta digunakan untuk menampilkan data peserta secara detail. Proses untuk membuat dialog detail peserta ini sama seperti saat membuat dialog tambah peserta. Perbedaannya hanyalah pada kode HTML pada dialog yang dibuat. Ikuti langkah berikut:
 
 Buatlah komponen baru dengan menuliskan perintah berikut ini pada terminal.
 
