@@ -1,3 +1,16 @@
+Pada progres kali ini saya akan membuat aplikasi peserta UAS yang menunjukan alamat peserta uas agar bisa melakukan ujian secara Take Home dan dapat di ketahui alamat para peserta untuk di konfirmasi secara langsung. 
+
+                                                 Aplikasi ini di buat oleh 
+
+/////////////////////////////////////////////////////////////////![image](https://user-images.githubusercontent.com/62318730/88663018-0eb4e800-d105-11ea-89fd-7d0ff34d15ad.png)\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+.................................................................................................................... [Ahmad Rofi](https://www.instagram.com/ahmad_rofi04/?hl=id)👍..............................................................................................................
+
+dengan menggunakan Aangular versi 10 dan Codeigniter versi 4 aplikasi ini di harapkan dapat membantu seseorang dalam pemantauan alamat peserta UAS
+
+![image](https://user-images.githubusercontent.com/62318730/88662719-90f0dc80-d104-11ea-9a9c-8e02fa1fc8c6.png)
+
+untuk langkah pembuatan aplikasi ini saya akan buat secara rinci untuk mengetahui proses pembuatan aplikasi peserta UAS ini
+
 ### **Memulai Angular**
 
 Untuk pembuatan aplikasi Peserta UAS ini di perlukan framework Angular. Angular tersedia dalam berbagai macam Sistem Operasi (SO) diantaranya Linux, Windows, dan Mac. Untuk instalasi Angular Tulislah perintah berikut:
@@ -104,7 +117,7 @@ Pada saat komponen baru dibuat, **secara otomatis** sistem Angular juga menambah
 
 Membuat desain HTML untuk menambahkan Peserta baru. Pada file tambah-peserta/tambah-peserta.component.html buatlah kode HTML berikut:
 
-![image](https://user-images.githubusercontent.com/62318730/88636168-c1278380-d0e2-11ea-90a8-6364840ff5ea.png)
+![image](https://user-images.githubusercontent.com/62318730/88659569-75cf9e00-d0ff-11ea-9a12-d399ac0845f3.png)
 
 Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file **app.component.ts**
 
@@ -118,7 +131,8 @@ Menambahkan trigger pada tombol TAMBAH PESERTA yang ada pada Toolbar. Tombol ter
 
 Pada browser yang telah menjalankan Angular dengan alamat domain localhost dengan port 4200. Hasilnya akan seperti ini:
 
-![image](https://user-images.githubusercontent.com/62318730/88637340-3fd0f080-d0e4-11ea-9e41-3cc523338617.png)
+![image](https://user-images.githubusercontent.com/62318730/88659022-92b7a180-d0fe-11ea-86ce-febe737dc52b.png)
+
 
 
 ***
@@ -129,4 +143,53 @@ Dialog detail peserta digunakan untuk menampilkan data peserta secara detail. Pr
 
 Buatlah komponen baru dengan menuliskan perintah berikut ini pada terminal.
 
+ **ng generate component detail-peserta**
+
 ![image](https://user-images.githubusercontent.com/62318730/88640789-89bbd580-d0e8-11ea-9a73-cd3405f76f3e.png)
+
+Tambahkan kode HTML berikut ini pada **detail-peserta.component.html**:
+
+![image](https://user-images.githubusercontent.com/62318730/88658761-22a91b80-d0fe-11ea-972c-d8bfed35d1d3.png)
+
+Tambahkan komponen DetailPesertaComponent pada EntryComponents dalam file **app.module.ts**. (Lihat langkah serupa pada bagian sebelum ini). Tambahkan juga komponen DetailPesertaComponent pada **app.component.ts** dan buat juga fungsi untuk membuka dialog.
+
+![image](https://user-images.githubusercontent.com/62318730/88660167-6d2b9780-d100-11ea-94d6-f41717018d8c.png)
+
+Kemudian panggil fungsi detailPeserta() melalui tombol DETAIL pada list menu.
+
+![image](https://user-images.githubusercontent.com/62318730/88660224-8896a280-d100-11ea-9e3a-295f67e7d37d.png)
+
+### **Membuat Dialog Konfirmasi Hapus Data**
+
+Konfirmasi diperlukan ketika pengguna akan menghapus data. Hal ini dilakukan untuk memastikan bahwa pengguna benar-benar akan menghapus data, bukan disebabkan karena ketidaksengajaan menekan tombol hapus data. Pada kasus ini kita akan membuat konfirmasi menggunaka MatDialog. Ikuti langkah berikut ini.
+
+Pertama, membuat komponen dialog-konfirmasi menggunakan perintah berikut ini. Perintah ini adalah shortcut untuk membuat komponen baru pada Angular.
+
+**ng g c dialog-konfirmasi**
+
+![image](https://user-images.githubusercontent.com/62318730/88660440-e925df80-d100-11ea-9492-cdd1faf8fa19.png)
+
+Kedua, Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file **app.module.ts**.Import komponen DialogKonfirmasiComponent pada **app.component.ts** dan tambahkan fungsi untuk menampilkan dialog.
+
+![image](https://user-images.githubusercontent.com/62318730/88661349-92210a00-d102-11ea-87c3-fbad821d2e7d.png)
+
+Ketiga, tambahkan kode HTML pada file dialog-konfirmasi/**dialog-konfirmasi.html**.
+
+![image](https://user-images.githubusercontent.com/62318730/88661284-76b5ff00-d102-11ea-8ddc-68840e823236.png)
+
+Keempat, menambahkan fungsi konfirmasi() pada dialog-konfirmasi/**dialog-konfirmasi.ts** untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus!.
+
+![image](https://user-images.githubusercontent.com/62318730/88661404-a7963400-d102-11ea-8110-cc7e16633745.png)
+
+### **Mengubah Warna Background (Dark Mode)** 
+
+dengan menambahkan code pada css, code yang di tambahkan pada file **app.component.css** adalah sebagai berikut :
+
+![image](https://user-images.githubusercontent.com/62318730/88661696-225f4f00-d103-11ea-82c9-8ed34b431cf4.png)
+
+Maka Tampilan pada website local 4200 akan seperti di bawah ini :
+
+![image](https://user-images.githubusercontent.com/62318730/88661456-bd0b5e00-d102-11ea-8edf-8539873eb105.png)
+
+### **Membuat Dialog Edit Data**
+Dialog edit data para prinsipnya sama dengan dialog membuat data baru. Oleh sebab itu kita akan memanfaatkan desain UI membuat data baru untuk keperluan edit data. Langkah teknis untuk melakukan hal tersebut akan kita bahas secara spesifik pada bagian edit data. Oleh sebab itu, menu EDIT pada list alamat akan kita kerjakan pada tahap selanjutnya.
