@@ -36,7 +36,9 @@ Setelah terminal masuk kedalam folder aplikasi Angular tulislah perintah ng serv
 
 
 Tanda proses ini berhasil adalah munculnya informasi Compiled successfully. Buka browser Anda dan arahkan ke alamat localhost:4200. Artinya sistem Angular membuat server portable yang dapat diakses pada alamat domain localhost dengan port 4200.
+
 ![image](https://user-images.githubusercontent.com/62318730/88584919-960a4900-d07c-11ea-8df5-54afaeda36a4.png)
+
 Gambar diatas adalah aplikasi Angular yang berhasil Anda buat. Sekarang kita akan mulai membangun aplikasi Buku Alamat.
 
 ***
@@ -44,6 +46,7 @@ Gambar diatas adalah aplikasi Angular yang berhasil Anda buat. Sekarang kita aka
 ### **Struktur File Angular**
 
 Sebelum memulai lebih lanjut untuk membuat aplikasi, terlebih dahulu kita pahami struktur file pada Angular. Struktur file pada Angular adalah sebagai berikut:
+
 ![image](https://user-images.githubusercontent.com/62318730/88585810-b981c380-d07d-11ea-96b0-8ba20c6b2fbe.png)
 
 File utama pengembangan ada pada folder app. Folder tersebut berisi beberapa file diantaranya:
