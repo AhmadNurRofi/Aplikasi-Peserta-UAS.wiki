@@ -85,7 +85,47 @@ Setelah selesai mengedit beberapa file tadi,tulislah perintah ng serve maka tand
 
 ![image](https://user-images.githubusercontent.com/62318730/88610333-90c6f180-d0b0-11ea-8d7d-202df9bd36ea.png)
 
+***
+
+### **Dialog Penambahan Alamat**
+
+Aplikasi ini menggunakan MatDialog untuk menambahkan data baru. Membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah berikut.
+
+** ng generate component tambah-peserta**
+
+Pastikan terminal sudah mengarah pada project Angular. Perintah diatas akan membuat beberapa file secara otomatis seperti tampak pada gambar berikut:
+
 ![image](https://user-images.githubusercontent.com/62318730/88616882-7b0cf880-d0bf-11ea-8d1c-b05f9da1cd88.png)
 
+Pada saat komponen baru dibuat, **secara otomatis** sistem Angular juga menambahkan kode baru pada **app.module.ts**. Karena komponen baru tersebut akan ditampilkan sebagai Dialog maka kita perlu menambahkan komponen tersebut pada atribut EntryComponents yang ada pada **app.module.ts**.
+
+![image](https://user-images.githubusercontent.com/62318730/88617959-13a47800-d0c2-11ea-844a-f4dbcff174df.png)
+
+Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-peserta/tambah-peserta.component.html buatlah kode HTML berikut:
+
+![image](https://user-images.githubusercontent.com/62318730/88636168-c1278380-d0e2-11ea-90a8-6364840ff5ea.png)
+
+Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file **app.component.ts**
+
+![image](https://user-images.githubusercontent.com/62318730/88636325-f0d68b80-d0e2-11ea-8e26-0572ddb421ef.png)
+
+Perintah diatas memanggil halaman TambahAlamatComponent yang ditampilkan dalam dialog.
+
+Menambahkan trigger pada tombol TAMBAH PESERTA yang ada pada Toolbar. Tombol tersebut digunakan untuk memanggil fungsi tambahPeserta() yang sudah dibuat pada proses sebelum ini. Tambahkan perintah (click)="tambahPeserta()" pada file **app.component.html**
+
+![image](https://user-images.githubusercontent.com/62318730/88636818-9be74500-d0e3-11ea-9908-905b7a370349.png)
+
+Pada browser yang telah menjalankan Angular dengan alamat domain localhost dengan port 4200. Hasilnya akan seperti ini:
+
+![image](https://user-images.githubusercontent.com/62318730/88637340-3fd0f080-d0e4-11ea-9e41-3cc523338617.png)
 
 
+***
+
+### **Dialog Detail Alamat**
+
+Dialog detail alamat digunakan untuk menampilkan data alamat secara detail. Proses untuk membuat dialog detail alamat ini sama seperti saat membuat dialog tambah alamat. Perbedaannya hanyalah pada kode HTML pada dialog yang dibuat. Ikuti langkah berikut:
+
+Buatlah komponen baru dengan menuliskan perintah berikut ini pada terminal.
+
+![image](https://user-images.githubusercontent.com/62318730/88640789-89bbd580-d0e8-11ea-9a73-cd3405f76f3e.png)
