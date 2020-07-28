@@ -1,9 +1,10 @@
 Pada progres kali ini saya akan membuat aplikasi peserta UAS yang menunjukan alamat peserta uas agar bisa melakukan ujian secara Take Home dan dapat di ketahui alamat para peserta untuk di konfirmasi secara langsung. 
 
-                                                 Aplikasi ini di buat oleh 
+                              Aplikasi ini di buat oleh 
 
-/////////////////////////////////////////////////////////////////![image](https://user-images.githubusercontent.com/62318730/88663018-0eb4e800-d105-11ea-89fd-7d0ff34d15ad.png)\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
-.................................................................................................................... [Ahmad Rofi](https://www.instagram.com/ahmad_rofi04/?hl=id)👍..............................................................................................................
+//////////////////////////////////////////![image](https://user-images.githubusercontent.com/62318730/88663018-0eb4e800-d105-11ea-89fd-7d0ff34d15ad.png)\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+
+............................................................................ [Ahmad Rofi](https://www.instagram.com/ahmad_rofi04/?hl=id)👍................................................................................
 
 dengan menggunakan Aangular versi 10 dan Codeigniter versi 4 aplikasi ini di harapkan dapat membantu seseorang dalam pemantauan alamat peserta UAS
 
