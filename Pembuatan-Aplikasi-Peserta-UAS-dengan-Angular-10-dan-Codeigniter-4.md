@@ -1,12 +1,6 @@
 Pada progres kali ini saya akan membuat aplikasi peserta UAS yang menunjukan alamat peserta uas agar bisa melakukan ujian secara Take Home dan dapat di ketahui alamat para peserta untuk di konfirmasi secara langsung. 
 
-![image](https://user-images.githubusercontent.com/62318730/88662719-90f0dc80-d104-11ea-9a9c-8e02fa1fc8c6.png)
-
-                         Aplikasi ini di buat oleh 
-
-----------------------------------![image](https://user-images.githubusercontent.com/62318730/88663018-0eb4e800-d105-11ea-89fd-7d0ff34d15ad.png)----------------------------------------------
-
-...............................................................[Ahmad Rofi](https://www.instagram.com/ahmad_rofi04/?hl=id)👍................................................................................
+![image](https://user-images.githubusercontent.com/62318730/88675140-d1f0ed00-d114-11ea-9b8b-1af26482126a.png)
 
 Dengan menggunakan Aangular versi 10 dan Codeigniter versi 4 aplikasi ini di harapkan dapat membantu seseorang dalam pemantauan alamat peserta UAS. untuk langkah pembuatan aplikasi ini saya akan buat secara rinci untuk mengetahui proses pembuatan aplikasi peserta UAS ini
 
@@ -205,9 +199,14 @@ Saya sarankan Anda menggunakan Codeigniter yang sudah dikonfirgurasi agar dapat 
 
 Pastikan isi folder rest-api adalah seperti berikut ini:
 
-![image](https://user-images.githubusercontent.com/62318730/88664667-9d2a6900-d107-11ea-870b-afbe9a37cbf6.png)
+![image](https://user-images.githubusercontent.com/62318730/88675379-141a2e80-d115-11ea-847d-8c552b278703.png)
 
-### **Mengatur Koneksi HTTP Angular**
+
+***
+
+
+# **Mengatur Koneksi HTTP Angular**
+### **Menambahkan Data Baru, Menampilkan Data, Memperbarui Data, & Menghapus Data**
 
 Sekarang kita tinggalkan dulu aplikasi API Codeigniter. Kita akan membuat pengaturan pada aplikasi Angular agar terhubung dengan API Codeigniter. Ikuti langkah berikut untuk melakukan pengaturan koneksi HTTP pada angular.
 
@@ -220,3 +219,61 @@ Berikutnya adalah membuat api.service.ts dengan menjalankan perintah berikut ini
 ![image](https://user-images.githubusercontent.com/62318730/88665102-4c674000-d108-11ea-8193-6487f20731d1.png)
 
 Perintah ng g service api akan menciptakan dua file yaitu api.service.spec.ts dan api.service.ts. Tuliskan kode berikut ini pada file api.service.ts.
+
+![image](https://user-images.githubusercontent.com/62318730/88677558-a28faf80-d117-11ea-8d07-07770ebd0c53.png)
+
+Setelah itu, memanggil data pada server melalui komponen app.component.ts. Tambahkan kode berikut ini pada file app.component.ts
+
+![image](https://user-images.githubusercontent.com/62318730/88679905-23e84180-d11a-11ea-959d-f98724264487.png)
+
+Terdapat tiga bagian kode yang harus ditambahkan pada file app.component.ts. Kode this.getData() akan dieksekusi ketika halaman tersebut ditampilkan. Kode this.getData() akan mengeksekusi fungsi getData(). Fungsi tersebut memanggil this.api yang sudah dibuat pada tahap 4. Service yang dipanggil pada fungsi tersebut adalah fungsi status() yang memanggil data dari server http://localhost/rest-api/index.php/api/status.
+
+Jalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian **Network** dan perhatikan gambar berikut:
+
+![image](https://user-images.githubusercontent.com/62318730/88680059-4bd7a500-d11a-11ea-84ac-45b2ae93b90c.png)
+
+***
+
+### **Menyediakan Data pada API**
+Kita kembali pada aplikasi API Codeigniter. Skenario pada penyediaan data ini adalah sebagai berikut:
+
+Pertama, Membuat Mysql database. Untuk melakukan hal ini, buatlah data dummy pada Mysql database. Buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Buatlah database baru dengan nama buku_alamat.
+
+![image](https://user-images.githubusercontent.com/62318730/88675454-298f5880-d115-11ea-9a62-aada11aec63c.png)
+
+Setelah itu, kita perlu menyediakan Data pada API Codeigniter agar API yang kita buat dapat membaca data yang tersimpan dalam Mysql database maka perlu dilakukan pengaturan koneksi database pada Codeigniter. Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama.
+
+![image](https://user-images.githubusercontent.com/62318730/88680859-26976680-d11b-11ea-9d06-043482fec616.png)
+
+Berikutnya buka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter.
+
+![image](https://user-images.githubusercontent.com/62318730/88681237-8db51b00-d11b-11ea-9168-5c575119c0c9.png)
+
+Gambar di atas adalah respon data yang dihasilkan oleh fungsi getData(). Selanjutnya, kita akan tampilkan hasil tersebut pada User Interface daftar alamat yang sudah dibuat sebelumnya.
+
+Update file app.component.html sehingga seperti pada kode berikut:
+
+![image](https://user-images.githubusercontent.com/62318730/88681419-c0f7aa00-d11b-11ea-86fa-c65f0946bd53.png)
+
+***
+
+### **Mendistribusikan Aplikasi ke Website**
+
+Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah berikut ini:
+
+![image](https://user-images.githubusercontent.com/62318730/88676933-e1713580-d116-11ea-8e48-2e0cf55ac034.png)
+
+File hasil deployment Angular yang dapat dijalankan di berbagai lingkungan misalnya web, ekstensi Chrome, aplikasi desktop, maupun aplikasi mobile. Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat. Akses melalui browser dengan alamat localhost/buku-alamat. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web.
+![image](https://user-images.githubusercontent.com/62318730/88677374-63f9f500-d117-11ea-82c0-af35a9a7aa92.png)
+
+
+
+
+
+***
+
+                         Aplikasi ini di buat oleh 
+
+----------------------------------![image](https://user-images.githubusercontent.com/62318730/88663018-0eb4e800-d105-11ea-89fd-7d0ff34d15ad.png)----------------------------------------------
+
+.................................................................[Ahmad Rofi](https://www.instagram.com/ahmad_rofi04/?hl=id)................................................................................
