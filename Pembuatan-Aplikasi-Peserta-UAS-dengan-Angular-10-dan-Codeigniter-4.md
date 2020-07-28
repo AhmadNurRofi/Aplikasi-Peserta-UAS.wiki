@@ -63,7 +63,7 @@ Pastikan terminal Anda sudah mengarah pada folder project Angular yang sebelumny
 
 MD memberikan pilihan untuk tema yang akan digunakan. MD memberikan 4 pilihan tema yang dapat kita pilih. Selain pilihan tema, MD juga menyediakan pilihan untuk memasukkan library untuk animasi.
 ***
-### **Menerapkan Template dalam Aplikasi**
+### **Menerapkan Template dalam Aplikasi, Membuat Toolbar, dan Membuat Card Daftar Alamat**
 Sekarang kita akan memasang beberapa komponen UI kedalam aplikasi dengan langkah berikut ini:
 
 Memasukkan modul komponen Material Desain kedalam modul **app.module.ts**,
@@ -75,6 +75,17 @@ Memasukkan komponen desain pada **app.component.html**, Modul Toolbar sudah dima
 
 ![image](https://user-images.githubusercontent.com/62318730/88610743-a688e680-d0b1-11ea-9ae1-1845e293ea18.png)
 
+Modul komponen toolbar sudah dimasukkan pada tahap sebelum ini. Sekarang kita akan tambahkan tombol Buat Alamat yang diletakkan pada sisi kanan Toolbar. Untuk membuatnya ikuti langkah berikut:
 
+Tambahkan CSS pada file app.component.css dengan kode berikut ini:
+
+![image](https://user-images.githubusercontent.com/62318730/88617331-93c9de00-d0c0-11ea-9179-03be9d6fb87c.png)
+
+Setelah selesai mengedit beberapa file tadi,tulislah perintah ng serve maka tanda proses ini berhasil adalah munculnya informasi Compiled successfully. Buka browser Anda dan arahkan ke alamat localhost:4200. Artinya sistem Angular membuat server portable yang dapat diakses pada alamat domain localhost dengan port 4200. Hasilnya akan seperti ini:
 
 ![image](https://user-images.githubusercontent.com/62318730/88610333-90c6f180-d0b0-11ea-8d7d-202df9bd36ea.png)
+
+![image](https://user-images.githubusercontent.com/62318730/88616882-7b0cf880-d0bf-11ea-8d1c-b05f9da1cd88.png)
+
+
+
